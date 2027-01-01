@@ -15,3 +15,19 @@ a{color:var(--accent)}
 .card{background:var(--panel);border-radius:14px;padding:18px 20px;margin:18px 0}
 .lang{font-size:14px;color:var(--muted)}
 footer{margin-top:40px;font-size:13px;color:var(--muted)}
+/* help pages: guide and questions */
+header.help{flex-wrap:wrap}
+header.help nav{flex-wrap:wrap;row-gap:4px}
+nav a[aria-current="page"]{color:var(--fg);font-weight:600}
+.langs{display:flex;gap:8px;margin:0 0 18px}
+.langs a{min-width:46px;padding:6px 12px;border:1px solid var(--muted);border-radius:999px;font-size:13px;font-weight:700;text-align:center;text-decoration:none;color:var(--fg)}
+.langs a[aria-current="page"]{background:var(--fg);border-color:var(--fg);color:var(--bg)}
+section{scroll-margin-top:12px}
+details{border-top:1px solid color-mix(in srgb,var(--muted) 35%,transparent);scroll-margin-top:12px}
+summary{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:56px;padding:10px 0;font-weight:700;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"⌄";color:var(--muted)}
+details[open] summary::after{content:"⌃"}
+details p{margin-top:0}
+/* the old rule «header a» made the menu links 26px too: here they stay a menu */
+header.help nav a{font-size:14px;font-weight:600}
